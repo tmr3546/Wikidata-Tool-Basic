@@ -1,0 +1,13 @@
+[SEARCH]
+max_subjects = 100
+language = en
+search_timeout = 20
+
+[DISPLAY]
+show_description = true
+show_wikidata_url = true
+show_subject_id = true
+show_property_counts = true
+
+[RESEARCH]
+show_claims = true

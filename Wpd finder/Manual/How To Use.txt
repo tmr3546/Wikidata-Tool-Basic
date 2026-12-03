@@ -1,0 +1,9 @@
+WIKIDATA TOOL USER MANUAL 
+
+1) Make sure you have all the required python files included in the perquisites folder.
+2) Open the "Wikidata Tool.py" file. 
+3) Type your subject when prompted.
+4) The order is from most popular to least.
+5) After finding your subject type the Follow up number where prompted.
+6) The program will find further details about said subject 
+
